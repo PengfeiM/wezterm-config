@@ -15,21 +15,22 @@ return {
    animation_fps = 120,
    cursor_blink_ease_in = 'EaseOut',
    cursor_blink_ease_out = 'EaseOut',
-   default_cursor_style = 'BlinkingBlock',
+   default_cursor_style = 'SteadyUnderline',
    cursor_blink_rate = 650,
 
    -- color scheme
-   colors = colors,
+   -- colors = colors,
+   color_scheme = 'Dracula (Official)',
 
    -- background: pass in `true` if you want wezterm to start with focus mode on (no bg images)
    background = backdrops:initial_options(false),
 
    -- scrollbar
-   enable_scroll_bar = true,
+   enable_scroll_bar = false,
 
    -- tab bar
-   enable_tab_bar = true,
-   hide_tab_bar_if_only_one_tab = false,
+   enable_tab_bar = false,
+   hide_tab_bar_if_only_one_tab = true,
    use_fancy_tab_bar = false,
    tab_max_width = 25,
    show_tab_index_in_tab_bar = false,

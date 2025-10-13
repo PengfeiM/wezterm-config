@@ -78,6 +78,11 @@ function BackDrops:_create_opts()
       {
          source = { File = self.images[self.current_idx] },
          horizontal_align = 'Center',
+         vertical_align = 'Middle',
+         width = '100%',
+         -- height = '100%',
+         repeat_x = 'NoRepeat',
+         repeat_y = 'NoRepeat',
       },
       {
          source = { Color = colors.background },
@@ -85,7 +90,7 @@ function BackDrops:_create_opts()
          width = '120%',
          vertical_offset = '-10%',
          horizontal_offset = '-10%',
-         opacity = 0.96,
+         opacity = 0.8,  -- original value: 0.96
       },
    }
 end

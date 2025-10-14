@@ -231,6 +231,12 @@ local keys = {
    },
 }
 
+-- keys: macOS opt + arrow to jump words
+if platform.is_mac then
+    table.insert(keys, {key="LeftArrow", mods="OPT", action=wezterm.action{SendString="\x1bb"}})
+    table.insert(keys, {key="RightArrow", mods="OPT", action=wezterm.action{SendString="\x1bf"}})
+end
+
 -- stylua: ignore
 ---@type table<string, Key[]>
 local key_tables = {
